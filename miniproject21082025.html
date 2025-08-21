@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Document</title>
+</head>
+<body style="background-color: rgb(232, 173, 232); text-align: center;"></body>
+    <h1 style=" text-align: center; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;color: navy;">Job application Form</h1>
+
+    <form action="#" method="post" style="display:inline-block; text-align: left; background-color: white; padding: 20px; border-radius: 10px; border: 2px solid black; margin: 10px;">
+    
+    <fieldset id="first" style="border: 2px solid rgb(7, 26, 233); border-radius: 10px; background-color:rgb(239, 217, 239);">
+        <legend>Personal Information</legend>
+    <label for="fname" >First Name:</label><br>
+        <input type="text" id="fname" name="fname" required><br><br>
+         <label for="lname">Last Name:</label><br>
+        <input type="text" id="lname" name="lname" required><br><br>
+         
+        
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="pno">Phone No:</label><br>
+        <input type="number" id="pno" name="pno" required><br><br>
+        </fieldset>
+ <br>
+<fieldset id="second" style="border: 2px solid rgb(7, 26, 233); border-radius: 10px;background-color:rgb(239, 217, 239);">
+    <legend>Job Information</legend>
+        <label for="paf" >Position Applied For:</label><br>
+        <input type="text" id="paf" name="paf" required><br><br>
+         <label for="yaex">Years of Experience:</label><br>
+        <input type="text" id="yaex" name="yaex" required><br><br>
+       
+
+        <label for="cover letter">Cover Letter:</label><br>
+        <input  style="tab-size: 20px;" id="cover letter" name="cover letter">
+        </fieldset>
+        <br>
+    <br>
+<fieldset id="third" style="border: 2px solid rgb(7, 26, 233); border-radius: 10px;background-color:rgb(239, 217, 239);">
+        <legend>Availability Start Date</legend>
+       
+        <label for="asd" >Availability Start Date:</label><br>
+        <input type="date" id="asd" name="asd" required><br><br>
+         <label for="wtre">Willing To Relocate:</label><br>
+        <input type="text" id="wtre" name="wtre" required><br><br>
+       </fieldset>
+
+        <button type="submit" style="color: brown;touch-action:  ; text-align: center;flex-direction: column ;"onclick="location.href='first.html'; alert('Hello');">Submit</button>
+
+
+</body>
+</html>
